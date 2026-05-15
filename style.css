@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+.navegacion {
+    background-color: rgb(112, 112, 112);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 5rem;
+
+}
+
+.logo img {
+    width: 25%;
+    height: 100%;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    list-style: none;
+    text-decoration: none;
+
+    width: 100%;
+    height: 5rem;
+    justify-content: right;
+    margin-right: 5px;
+}
+
+
+.botones {
+    color: rgb(0, 0, 0);
+}
+
+.botones:hover {
+    color: rgb(194, 11, 11);
+    transition: color 0.3s ease;
+}
+
+
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-image: url(hero.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    width: 100%;
+}
+
+.titulo {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 3rem;
+    font-weight: 700;
+    padding: 1rem;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    background-color: #c44d26;
+    color: white;
+    margin: 0 0 10px 0;
+    text-align: center;
+}
+
+.sub {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 400;
+    padding: 1rem;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    background-color: #aa4220;
+    color: white;
+    margin: 0;
+    text-align: center;
+}
+
+
+.xd{
+    width: 100%;
+}
+
+
+
+.servicios{
+   
+    width: 100%;
+    background-color: #CCC;
+    font-family: 'Montserrat', sans-serif;
+}
+
+
+.separacion{
+    display: flex;
+    width: 100%;
+    
+}
+
+.repertorio{
+    flex-direction: column;
+    width: 300px;
+    height: 125;
+    margin: 15px;
+    gap: 15px;
+    background-color: #fff;
+}
+
+.repertorio:hover{
+    background-color: #664949;
+}
+
+
+.imgji{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+
+
+.Ns{
+    text-align: center;
+    padding: 16px;
+    margin: 16px;
+}
+
+
+.titulosServ{
+    text-align: center;
+    margin: 1rem;
+}
+
+.eseTexto{
+    text-align: center;
+    margin: 1rem;
+}
