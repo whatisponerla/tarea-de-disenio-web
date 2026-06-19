@@ -10,6 +10,24 @@
 
 }
 
+.desplegarMenu {
+    display: none;
+    gap: 5px;
+
+    top: 5rem;
+    right: 0;
+    background-color: rgb(112, 112, 112);
+    padding: 1rem;
+    margin-right: 5px;
+}
+
+
+
+.menuDesplegable {
+    display: none;
+    flex-direction: column;
+}
+
 .logo img {
     width: 25%;
     height: 100%;
@@ -133,4 +151,156 @@
 .eseTexto{
     text-align: center;
     margin: 1rem;
+}
+
+
+.whatsapp{
+    position: fixed;
+    bottom: 1rem;
+    right: 1rem;
+}
+
+.logoWasap{
+    width: 50px;
+    height: 50px;
+}
+
+.somos{
+    flex-direction: column;
+    justify-content: center;
+}
+
+.columna1{
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap : 1.5rem;
+}
+
+.columna2{
+    
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap : 1.5rem;
+}
+
+.bloque-informativo{
+    width: 40%;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem; 
+}
+
+.bloque-informativo p {
+    font-size: 18px; 
+}
+.bloque-informativo h3 {
+    color: black;
+    text-transform: uppercase;
+}
+
+.bloque-img {
+    width: 40%; 
+    height: 400px;
+}
+
+.imgSomos {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+
+.boton {
+    background-color: transparent;
+    width: 200px;
+    padding: 1rem;
+    border: 2px solid black;
+    transition: all 0.3s ease;
+}
+.boton:hover {
+    color: #c44d26; 
+    border-color: #c44d26;
+    cursor: pointer;
+    box-shadow: 2px 2px 4px #CCC;
+}
+
+
+
+
+@media (max-width:768px){
+    .desplegarMenu{
+        display: flex;
+    }
+
+    .menu{
+        display: none;
+        width: 100%;
+    }
+    
+    .menuDesplegable{
+        display: none;
+        width: 100%;
+        align-items: center;
+        justify-content: center;
+        position: fixed;
+        top: 5rem;
+        right: 11px;
+        width: 120px;
+        z-index: 999;
+        background-color: rgb(112, 112, 112);
+
+    }
+
+
+
+}
+
+@media (max-width:768px){
+    .columna1, .columna2{
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .bloque-informativo, .bloque-img{
+        width: 100%;
+        height: auto;
+    }
+
+    .imgSomos{
+        height: auto;
+    }
+    .titulo{
+        font-size: 2rem;
+    }
+    .sub{
+        font-size: 1rem;
+    }
+    .xd{
+        position: relative;
+        top: 0;
+        width: 100%;
+        height: 5rem;
+
+    }
+    .servicios{
+        
+        top: 0;
+        width: 100%;
+    }
+    .separacion{
+       
+        top: 0;
+        width: 100%;
+        display: flex; 
+        flex-direction: column;
+        align-items: center;
+    }
 }
